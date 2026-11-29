@@ -38,6 +38,7 @@ My goal is to develop my skills and knowledge in the following:
 | [0014-longest-common-prefix](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0067-add-binary) |
 | [0344-reverse-string](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0387-first-unique-character-in-a-string) |
@@ -56,6 +57,7 @@ My goal is to develop my skills and knowledge in the following:
 | [0009-palindrome-number](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0268-missing-number) |
@@ -79,6 +81,7 @@ My goal is to develop my skills and knowledge in the following:
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/eziz-hezretov/leetcode-problems/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/eziz-hezretov/leetcode-problems/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -144,6 +147,7 @@ My goal is to develop my skills and knowledge in the following:
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
