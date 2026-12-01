@@ -161,12 +161,14 @@ My goal is to develop my skills and knowledge in the following:
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Breadth-First Search
@@ -177,6 +179,7 @@ My goal is to develop my skills and knowledge in the following:
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -238,4 +241,8 @@ My goal is to develop my skills and knowledge in the following:
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0005-longest-palindromic-substring) |
+## Stack
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
