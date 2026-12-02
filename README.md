@@ -94,6 +94,7 @@ My goal is to develop my skills and knowledge in the following:
 | [0027-remove-element](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0078-subsets) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0217-contains-duplicate) |
@@ -148,6 +149,7 @@ My goal is to develop my skills and knowledge in the following:
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
@@ -245,4 +247,8 @@ My goal is to develop my skills and knowledge in the following:
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0094-binary-tree-inorder-traversal) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
