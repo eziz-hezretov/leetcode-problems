@@ -92,6 +92,7 @@ My goal is to develop my skills and knowledge in the following:
 | [0014-longest-common-prefix](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0078-subsets) |
@@ -119,6 +120,7 @@ My goal is to develop my skills and knowledge in the following:
 | [0026-remove-duplicates-from-sorted-array](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0031-next-permutation](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0031-next-permutation) |
 | [0344-reverse-string](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0557-reverse-words-in-a-string-iii) |
 ## Prefix Sum
