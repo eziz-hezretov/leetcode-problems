@@ -33,6 +33,7 @@ My goal is to develop my skills and knowledge in the following:
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0014-longest-common-prefix) |
@@ -71,6 +72,7 @@ My goal is to develop my skills and knowledge in the following:
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0217-contains-duplicate) |
@@ -253,4 +255,8 @@ My goal is to develop my skills and knowledge in the following:
 |  |
 | ------- |
 | [0078-subsets](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0078-subsets) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/eziz-hezretov/leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
